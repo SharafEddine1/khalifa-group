@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Khalifa Group — Premium luxury lighting and decoration solutions for villas, hotels, restaurants, and commercial projects in Marrakech, Morocco." />
+  <meta name="keywords" content="lighting, chandeliers, Marrakech, Morocco, luxury lighting, decoration, Khalifa Group" />
+  <meta property="og:title" content="Khalifa Group | Luxury Lighting & Decoration — Marrakech" />
+  <meta property="og:description" content="Illuminate your space with luxury and elegance. Premium lighting for homes, hotels, and commercial projects." />
+  <meta property="og:type" content="website" />
+  <title>Khalifa Group | Luxury Lighting & Decoration — Marrakech</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">KG</div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-symbol">✦</span>
+        <span class="logo-text">Khalifa<em>Group</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#categories">Collections</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about">About</a>
+      <a href="#categories">Collections</a>
+      <a href="#projects">Projects</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=80" alt="Luxury chandelier" class="hero-img hero-img-1 active" />
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1800&q=80" alt="Elegant lighting" class="hero-img hero-img-2" />
+      <img src="https://images.unsplash.com/photo-1545579133-99bb5ad189be?w=1800&q=80" alt="Interior lighting" class="hero-img hero-img-3" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content reveal">
+      <p class="hero-eyebrow">Marrakech, Morocco — Est. 2005</p>
+      <h1 class="hero-headline">
+        Illuminate Your Space<br />
+        <em>with Luxury &amp; Elegance</em>
+      </h1>
+      <p class="hero-sub">Premium lighting solutions for homes, hotels,<br class="br-desktop" /> restaurants, and commercial projects.</p>
+      <div class="hero-actions">
+        <a href="#categories" class="btn btn-gold">View Collection</a>
+        <a href="https://wa.me/212622296031" target="_blank" rel="noopener" class="btn btn-outline">
+          <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-dots">
+      <button class="dot active" data-index="0"></button>
+      <button class="dot" data-index="1"></button>
+      <button class="dot" data-index="2"></button>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE DIVIDER ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Chandeliers</span><span class="sep">✦</span>
+      <span>Indoor Lighting</span><span class="sep">✦</span>
+      <span>Outdoor Lighting</span><span class="sep">✦</span>
+      <span>LED Solutions</span><span class="sep">✦</span>
+      <span>Decorative Lighting</span><span class="sep">✦</span>
+      <span>Commercial Projects</span><span class="sep">✦</span>
+      <span>Chandeliers</span><span class="sep">✦</span>
+      <span>Indoor Lighting</span><span class="sep">✦</span>
+      <span>Outdoor Lighting</span><span class="sep">✦</span>
+      <span>LED Solutions</span><span class="sep">✦</span>
+      <span>Decorative Lighting</span><span class="sep">✦</span>
+      <span>Commercial Projects</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-image-wrap reveal">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=900&q=80" alt="Khalifa Group showroom" class="about-img" />
+        <div class="about-badge">
+          <span class="badge-num">20<sup>+</sup></span>
+          <span class="badge-label">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Crafting Light.<br /><em>Defining Spaces.</em></h2>
+        <p class="about-body">Founded in the heart of Marrakech, Khalifa Group has been transforming interiors across Morocco and beyond for over two decades. We curate and supply the finest lighting collections from Europe and the world's leading design houses, bringing museum-quality pieces to private residences, five-star hotels, and signature restaurants.</p>
+        <p class="about-body">Every project begins with listening. Our design consultants work alongside architects, interior designers, and homeowners to create lighting atmospheres that are both breathtaking and enduring.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">1,200<sup>+</sup></span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">500<sup>+</sup></span>
+            <span class="stat-label">Premium References</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">15</span>
+            <span class="stat-label">Countries Served</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CATEGORIES ========== -->
+  <section id="categories" class="dark-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Our <em>Collections</em></h2>
+        <p class="section-subtitle">Explore our curated range of lighting solutions for every space and vision.</p>
+      </div>
+      <div class="categories-grid">
+
+        <div class="cat-card reveal" style="--delay:0s">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=700&q=80" alt="Chandeliers" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-icon"><i class="fas fa-crown"></i></div>
+            <h3>Chandeliers</h3>
+            <p>Crystal, glass, and custom statement pieces that define the room they inhabit.</p>
+            <a href="#contact" class="cat-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="cat-card reveal" style="--delay:0.1s">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=700&q=80" alt="Indoor Lighting" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-icon"><i class="fas fa-lightbulb"></i></div>
+            <h3>Indoor Lighting</h3>
+            <p>Pendants, sconces, floor lamps, and ceiling fixtures in premium finishes.</p>
+            <a href="#contact" class="cat-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="cat-card reveal" style="--delay:0.2s">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1444395861010-4e3ee7a4be78?w=700&q=80" alt="Outdoor Lighting" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-icon"><i class="fas fa-moon"></i></div>
+            <h3>Outdoor Lighting</h3>
+            <p>Garden, terrace, and façade lighting built for endurance and visual drama.</p>
+            <a href="#contact" class="cat-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="cat-card reveal" style="--delay:0.3s">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="LED Solutions" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-icon"><i class="fas fa-bolt"></i></div>
+            <h3>LED Solutions</h3>
+            <p>Intelligent, energy-efficient LED systems tailored to architectural needs.</p>
+            <a href="#contact" class="cat-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="cat-card reveal" style="--delay:0.4s">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1495576775051-8af0d10f19b8?w=700&q=80" alt="Decorative Lighting" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-icon"><i class="fas fa-star"></i></div>
+            <h3>Decorative Lighting</h3>
+            <p>Artistic and sculptural lighting pieces that double as interior focal points.</p>
+            <a href="#contact" class="cat-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="cat-card reveal" style="--delay:0.5s">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80" alt="Commercial Lighting" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-icon"><i class="fas fa-building"></i></div>
+            <h3>Commercial Lighting</h3>
+            <p>Large-scale supply and installation for offices, retail, and hospitality.</p>
+            <a href="#contact" class="cat-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Portfolio</p>
+        <h2 class="section-title">Featured <em>Projects</em></h2>
+        <p class="section-subtitle">A selection of spaces we have transformed across Morocco and the region.</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="proj-card proj-large reveal" style="--delay:0s">
+          <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200&q=80" alt="Luxury Villa — Marrakech" />
+          <div class="proj-overlay">
+            <p class="proj-cat">Residential</p>
+            <h3>Private Villa — Marrakech Palmeraie</h3>
+            <p>Full lighting concept for a 2,400 m² private estate</p>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" style="--delay:0.1s">
+          <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80" alt="5-Star Hotel Lobby" />
+          <div class="proj-overlay">
+            <p class="proj-cat">Hospitality</p>
+            <h3>5-Star Hotel Lobby</h3>
+            <p>Chandelier installation &amp; ambient design</p>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" style="--delay:0.2s">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Luxury Restaurant" />
+          <div class="proj-overlay">
+            <p class="proj-cat">Food &amp; Beverage</p>
+            <h3>Signature Restaurant, Casablanca</h3>
+            <p>Atmospheric dining lighting across 3 floors</p>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" style="--delay:0.3s">
+          <img src="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?w=800&q=80" alt="Luxury Retail Boutique" />
+          <div class="proj-overlay">
+            <p class="proj-cat">Retail</p>
+            <h3>Fashion Boutique — Rabat</h3>
+            <p>Accent lighting enhancing luxury retail experience</p>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" style="--delay:0.4s">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80" alt="Corporate Office" />
+          <div class="proj-overlay">
+            <p class="proj-cat">Commercial</p>
+            <h3>Corporate HQ — Casablanca Finance City</h3>
+            <p>Intelligent LED office lighting system</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section id="why-us" class="dark-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Our Commitment</p>
+        <h2 class="section-title">Why Choose <em>Khalifa Group</em></h2>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card reveal" style="--delay:0s">
+          <div class="why-icon"><i class="fas fa-gem"></i></div>
+          <h3>Premium Quality</h3>
+          <p>We source exclusively from certified European and international manufacturers, ensuring every piece meets the highest durability and aesthetic standards.</p>
+        </div>
+
+        <div class="why-card reveal" style="--delay:0.1s">
+          <div class="why-icon"><i class="fas fa-drafting-compass"></i></div>
+          <h3>Expert Advice</h3>
+          <p>Our in-house design consultants bring years of expertise to each project, guiding you from concept to installation with precise, personalised guidance.</p>
+        </div>
+
+        <div class="why-card reveal" style="--delay:0.2s">
+          <div class="why-icon"><i class="fas fa-palette"></i></div>
+          <h3>Modern Designs</h3>
+          <p>From classic Moorish-inspired forms to cutting-edge contemporary aesthetics, our curated catalogue spans every design language.</p>
+        </div>
+
+        <div class="why-card reveal" style="--delay:0.3s">
+          <div class="why-icon"><i class="fas fa-shipping-fast"></i></div>
+          <h3>Fast Delivery</h3>
+          <p>Our logistics network ensures reliable delivery across Morocco and international shipping for projects abroad, on schedule every time.</p>
+        </div>
+
+        <div class="why-card reveal" style="--delay:0.4s">
+          <div class="why-icon"><i class="fas fa-handshake"></i></div>
+          <h3>Client Satisfaction</h3>
+          <p>Over 1,200 completed projects speak to our commitment — we consider a project complete only when you are completely delighted.</p>
+        </div>
+
+        <div class="why-card reveal" style="--delay:0.5s">
+          <div class="why-icon"><i class="fas fa-tools"></i></div>
+          <h3>After-Sales Support</h3>
+          <p>Our relationship does not end at installation. We provide ongoing maintenance, replacements, and technical support for every project we undertake.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Client Voices</p>
+        <h2 class="section-title">What Our <em>Clients Say</em></h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testi-card reveal" style="--delay:0s">
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p class="testi-text">Khalifa Group transformed our hotel lobby into something truly spectacular. The grand chandelier they installed has become the talk of every guest who walks in. Exceptional taste and professionalism throughout.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">YB</div>
+            <div>
+              <strong>Youssef Benali</strong>
+              <span>General Manager, La Sultana Marrakech</span>
+            </div>
+          </div>
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+        </div>
+
+        <div class="testi-card reveal" style="--delay:0.15s">
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p class="testi-text">We used Khalifa Group for our villa renovation in the Palmeraie. From the first showroom visit to the final installation, the service was impeccable. Every fixture was exactly as presented — no surprises, only beauty.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">SF</div>
+            <div>
+              <strong>Sophia Fernandez</strong>
+              <span>Interior Designer &amp; Private Client</span>
+            </div>
+          </div>
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+        </div>
+
+        <div class="testi-card reveal" style="--delay:0.3s">
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p class="testi-text">For our restaurant launch in Casablanca, Khalifa Group provided a complete lighting concept. The ambiance they created has been a defining element of our brand identity. Guests always comment on the atmosphere.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AO</div>
+            <div>
+              <strong>Amine Ouali</strong>
+              <span>Founder, Dar Zitoun Restaurant Group</span>
+            </div>
+          </div>
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="dark-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Visit Our <em>Showroom</em></h2>
+        <p class="section-subtitle">We would love to guide you through our collections in person. Book a consultation today.</p>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Showroom Address</strong>
+              <p>Sidi Ghanm الحي الصناعي, Marrakech 40000<br />Marrakech 40000, Morocco</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>Call Us</strong>
+              <p><a href="tel:+212706016411">+212 706016411</a></p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong>Opening Hours</strong>
+              <p>Mon–Sat: 9:00 AM – 7:00 PM<br />Sunday: Closed</p>
+            </div>
+          </div>
+          <div class="contact-buttons">
+            <a href="tel:+212706016411" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Call Now</a>
+            <a href="https://wa.me/212622296031" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+          <!-- Map placeholder -->
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <iframe
+                title="Khalifa Group Location"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3397.1!2d-7.9897!3d31.6295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDM3JzQ2LjIiTiA3wrA1OSczNC45Ilc!5e0!3m2!1sen!2sma!4v1700000000000!5m2!1sen!2sma"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" placeholder="+212 6XX XXX XXX" />
+            </div>
+            <div class="form-group">
+              <label for="project">Project Type</label>
+              <select id="project" name="project">
+                <option value="">Select project type</option>
+                <option>Private Villa / Residence</option>
+                <option>Hotel / Resort</option>
+                <option>Restaurant / Café</option>
+                <option>Office / Commercial</option>
+                <option>Retail Store</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+            <div class="form-success" id="form-success">
+              <i class="fas fa-check-circle"></i> Thank you! We will be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo">
+          <span class="logo-symbol">✦</span>
+          <span class="logo-text">Khalifa<em>Group</em></span>
+        </a>
+        <p class="footer-tagline">Luxury lighting &amp; decoration<br />Marrakech, Morocco</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          <a href="https://wa.me/212622296031" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#categories">Collections</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#categories">Chandeliers</a></li>
+          <li><a href="#categories">Indoor Lighting</a></li>
+          <li><a href="#categories">Outdoor Lighting</a></li>
+          <li><a href="#categories">LED Solutions</a></li>
+          <li><a href="#categories">Commercial</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Sidi Ghanm الحي الصناعي, Marrakech 40000<br />Marrakech, Morocco</p>
+        <p><i class="fas fa-phone-alt"></i> <a href="tel:+212706016411">+212 706 016 411</a></p>
+        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/212622296031" target="_blank" rel="noopener">WhatsApp Us</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Khalifa Group. All rights reserved.</p>
+        <p class="footer-credits">Premium Lighting &amp; Decoration — Marrakech, Morocco</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
